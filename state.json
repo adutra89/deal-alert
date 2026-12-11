@@ -10,7 +10,6 @@
   "x:v1|128242967981|0": "2026-12-10T00:07:32.813780+00:00",
   "x:v1|128244779443|0": "2026-12-11T00:18:06.325166+00:00",
   "x:v1|128246133527|0": "2026-12-11T17:53:22.343763+00:00",
-  "x:v1|137994595376|0": "2026-12-08T22:13:11.191991+00:00",
   "x:v1|137999188798|0": "2026-12-11T00:19:47.413004+00:00",
   "x:v1|137999188908|0": "2026-12-11T00:18:06.325166+00:00",
   "x:v1|137999230890|0": "2026-12-11T00:18:06.325166+00:00",
@@ -108,6 +107,7 @@
   "x:v1|860222383995|0": "2026-12-10T21:11:29.111668+00:00",
   "x:v1|860223534395|0": "2026-12-11T06:54:46.033484+00:00",
   "x:v1|860225303987|0": "2026-12-11T19:57:57.280794+00:00",
+  "x:v1|860225589730|0": "2026-12-11T22:23:21.973596+00:00",
   "x:v1|880190844603|0": "2026-12-09T00:18:50.776480+00:00",
   "x:v1|880193446523|0": "2026-12-10T00:07:32.813780+00:00",
   "x:v1|880196467578|0": "2026-12-11T03:05:48.040889+00:00",
@@ -131,6 +131,7 @@
   "x:v1|920241994519|0": "2026-12-11T06:54:46.033484+00:00",
   "x:v1|920242416514|0": "2026-12-11T05:10:19.717060+00:00",
   "x:v1|940158959701|0": "2026-12-10T15:39:02.585276+00:00",
+  "x:v1|940162218529|0": "2026-12-11T22:23:21.973596+00:00",
   "x:v1|960290155418|0": "2026-12-09T07:15:34.570899+00:00",
   "x:v1|960296230187|0": "2026-12-11T00:18:06.325166+00:00",
   "x:v1|960300222510|0": "2026-12-11T19:37:12.870914+00:00"
@@ -160,6 +161,11 @@
    "at": "2026-12-11T02:24:24.345462+00:00",
    "n": 3,
    "ref": 6.95
+  },
+  "1988 Ken Griffey 9": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 13,
+   "ref": 6.38
   },
   "1988 fleer Michael Jordan 120": {
    "at": "2026-12-11T11:20:41.330341+00:00",
@@ -328,6 +334,11 @@
   },
   "1989 donruss Ken Griffey 33 SGC 10": {
    "at": "2026-12-11T18:34:54.440257+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "1989 donruss Ken Griffey 33 purple": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -522,9 +533,9 @@
    "ref": 181.0
   },
   "1989 upper deck Ken Griffey 1 PSA 9": {
-   "at": "2026-12-11T09:39:05.788007+00:00",
-   "n": 8,
-   "ref": 1650.0
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 22,
+   "ref": 447.94
   },
   "1989 upper deck Ken Griffey 1 SGC 7": {
    "at": "2026-12-11T01:22:01.449310+00:00",
@@ -570,11 +581,6 @@
    "at": "2026-12-11T16:51:24.505484+00:00",
    "n": 38,
    "ref": 1.75
-  },
-  "1990 fleer Ken Griffey 14": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 16,
-   "ref": 5.93
   },
   "1990 fleer Ken Griffey 513": {
    "at": "2026-12-11T20:39:27.228310+00:00",
@@ -1121,6 +1127,11 @@
    "n": 39,
    "ref": 1.75
   },
+  "1992 Ken Griffey 549 PSA 9": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 3,
+   "ref": 55.55
+  },
   "1992 Ken Griffey 6": {
    "at": "2026-12-11T18:55:40.351977+00:00",
    "n": 0,
@@ -1597,8 +1608,8 @@
    "ref": 3.99
   },
   "1993 topps Ken Griffey 179": {
-   "at": "2026-12-10T23:57:25.081777+00:00",
-   "n": 29,
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 31,
    "ref": 1.49
   },
   "1993 topps Michael Jordan 101": {
@@ -1886,6 +1897,11 @@
    "n": 34,
    "ref": 2.49
   },
+  "1994 score Ken Griffey 3": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 25,
+   "ref": 1.58
+  },
   "1994 score stars Ken Griffey 32 gold PSA 8": {
    "at": "2026-12-11T19:16:28.681033+00:00",
    "n": 0,
@@ -1943,11 +1959,6 @@
   },
   "1994 upper deck Ken Griffey 224 SGC 8": {
    "at": "2026-12-11T04:49:27.240516+00:00",
-   "n": 0,
-   "ref": null
-  },
-  "1994 upper deck Michael Jordan 13": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
    "n": 0,
    "ref": null
   },
@@ -2501,6 +2512,11 @@
    "n": 10,
    "ref": 7.99
   },
+  "1996 fleer Kobe Bryant 13 PSA 8": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "1996 fleer Kobe Bryant 203": {
    "at": "2026-12-11T17:32:44.403256+00:00",
    "n": 37,
@@ -2530,6 +2546,11 @@
    "at": "2026-12-11T02:45:04.299371+00:00",
    "n": 31,
    "ref": 75.0
+  },
+  "1996 fleer metal Kobe Bryant 137 BGS 8.5": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 3,
+   "ref": 160.0
   },
   "1996 fleer metal Kobe Bryant 181 PSA 7": {
    "at": "2026-12-11T02:24:24.345462+00:00",
@@ -2646,11 +2667,6 @@
    "n": 3,
    "ref": 118.88
   },
-  "1996 skybox Kobe Bryant 203": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 25,
-   "ref": 40.980000000000004
-  },
   "1996 skybox Kobe Bryant 55 PSA 7": {
    "at": "2026-12-11T17:11:58.010738+00:00",
    "n": 11,
@@ -2756,11 +2772,6 @@
    "n": 0,
    "ref": null
   },
-  "1996 topps Kobe Bryant 138 PSA 5": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 9,
-   "ref": 144.99
-  },
   "1996 topps Kobe Bryant 138 PSA 8": {
    "at": "2026-12-11T20:39:27.228310+00:00",
    "n": 28,
@@ -2790,11 +2801,6 @@
    "at": "2026-12-11T07:15:28.982461+00:00",
    "n": 31,
    "ref": 6.99
-  },
-  "1996 topps best Kobe Bryant R23 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 29,
-   "ref": 320.0
   },
   "1996 topps chrome Ken Griffey 70 PSA 8": {
    "at": "2026-12-11T11:00:21.548822+00:00",
@@ -3011,6 +3017,11 @@
    "n": 17,
    "ref": 350.0
   },
+  "1997 fleer Michael Jordan 23": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 22,
+   "ref": 15.5
+  },
   "1997 fleer flair Ken Griffey 24": {
    "at": "2026-12-11T15:48:15.961428+00:00",
    "n": 25,
@@ -3100,6 +3111,16 @@
    "at": "2026-12-11T17:11:58.010738+00:00",
    "n": 11,
    "ref": 100.0
+  },
+  "1997 score Kobe Bryant 16": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 25,
+   "ref": 5.0
+  },
+  "1997 skybox Ken Griffey 40": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 9,
+   "ref": 149.99
   },
   "1997 skybox Kobe Bryant 195 PSA 8": {
    "at": "2026-12-11T09:18:44.153761+00:00",
@@ -3647,8 +3668,8 @@
    "ref": 5.01
   },
   "1998 topps Ken Griffey 30": {
-   "at": "2026-12-11T12:01:57.885815+00:00",
-   "n": 23,
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 21,
    "ref": 38.99
   },
   "1998 topps Ken Griffey 30 PSA 8": {
@@ -3690,6 +3711,11 @@
    "at": "2026-12-11T17:53:22.343763+00:00",
    "n": 11,
    "ref": 385.99
+  },
+  "1998 topps Kobe Bryant KS2": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 18,
+   "ref": 185.0
   },
   "1998 topps chrome Ken Griffey 8 refractor": {
    "at": "2026-12-10T23:15:50.786684+00:00",
@@ -4506,6 +4532,11 @@
    "n": 7,
    "ref": 26.99
   },
+  "2000 upper deck Kobe Bryant VF1": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 4,
+   "ref": 75.0
+  },
   "2000 upper deck Tom Brady 254 PSA 6": {
    "at": "2026-12-11T16:50:30.773978+00:00",
    "n": 0,
@@ -4530,6 +4561,11 @@
    "at": "2026-12-11T05:10:19.717060+00:00",
    "n": 31,
    "ref": 1.99
+  },
+  "2001 spx Kobe Bryant 38 PSA 10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2001 topps Ken Griffey 64 gold": {
    "at": "2026-12-11T02:03:40.042611+00:00",
@@ -4581,6 +4617,11 @@
    "n": 0,
    "ref": null
   },
+  "2002 contenders playoff Tom Brady 7": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 19,
+   "ref": 25.0
+  },
   "2002 donruss Ken Griffey 13": {
    "at": "2026-12-11T16:51:24.505484+00:00",
    "n": 31,
@@ -4611,11 +4652,6 @@
    "n": 0,
    "ref": null
   },
-  "2002 sp Ken Griffey 99 gold": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2002 sp authentic sp Kobe Bryant 37 PSA 9": {
    "at": "2026-12-11T18:14:02.334878+00:00",
    "n": 8,
@@ -4638,11 +4674,6 @@
   },
   "2002 topps Tom Brady 248 BCCG 10": {
    "at": "2026-12-11T14:25:34.375617+00:00",
-   "n": 0,
-   "ref": null
-  },
-  "2002 topps Tom Brady 248 SGC 8.5": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
    "n": 0,
    "ref": null
   },
@@ -4686,11 +4717,6 @@
    "n": 24,
    "ref": 6.35
   },
-  "2002 upper deck sp Ken Griffey 43 gold": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2002 upper deck sp authentic sp Tom Brady 1 PSA 9": {
    "at": "2026-12-10T23:57:25.081777+00:00",
    "n": 11,
@@ -4726,18 +4752,8 @@
    "n": 18,
    "ref": 85.0
   },
-  "2003 absolute playoff Ken Griffey 6": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2003 absolute playoff Tom Brady 12": {
    "at": "2026-12-11T06:13:23.712513+00:00",
-   "n": 0,
-   "ref": null
-  },
-  "2003 absolute sp playoff Ken Griffey 24": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
    "n": 0,
    "ref": null
   },
@@ -4801,6 +4817,11 @@
    "n": 12,
    "ref": 90.0
   },
+  "2003 fleer skybox LeBron James 16": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 3,
+   "ref": 161.5
+  },
   "2003 fleer ultra Tom Brady 114 gold PSA 8": {
    "at": "2026-12-11T15:27:33.652868+00:00",
    "n": 0,
@@ -4821,6 +4842,11 @@
    "n": 0,
    "ref": null
   },
+  "2003 topps LeBron James 111 PSA 9": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 5,
+   "ref": 83.0
+  },
   "2003 topps LeBron James 115": {
    "at": "2026-12-11T17:11:58.010738+00:00",
    "n": 3,
@@ -4837,9 +4863,9 @@
    "ref": null
   },
   "2003 topps LeBron James 221 PSA 7": {
-   "at": "2026-12-11T04:08:04.312096+00:00",
-   "n": 19,
-   "ref": 799.95
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 16,
+   "ref": 695.99
   },
   "2003 topps LeBron James 276": {
    "at": "2026-12-11T01:01:21.937677+00:00",
@@ -4875,6 +4901,11 @@
    "at": "2026-12-11T04:28:44.292575+00:00",
    "n": 8,
    "ref": 50.0
+  },
+  "2003 upper deck Ken Griffey MVP-11": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2003 upper deck Ken Griffey S4": {
    "at": "2026-12-11T05:31:02.184577+00:00",
@@ -4940,6 +4971,11 @@
    "at": "2026-12-11T18:55:40.351977+00:00",
    "n": 14,
    "ref": 10.0
+  },
+  "2003 upper deck LeBron James 3": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 12,
+   "ref": 10.25
   },
   "2003 upper deck LeBron James 9 PSA 10": {
    "at": "2026-12-11T21:21:02.447555+00:00",
@@ -5116,16 +5152,6 @@
    "n": 25,
    "ref": 6.95
   },
-  "2004 upper deck LeBron James 26 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 3,
-   "ref": 94.96
-  },
-  "2004 upper deck sp authentic sp LeBron James 14 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 12,
-   "ref": 59.99
-  },
   "2005 Ken Griffey 15": {
    "at": "2026-12-10T22:34:27.083732+00:00",
    "n": 0,
@@ -5206,20 +5232,15 @@
    "n": 0,
    "ref": null
   },
-  "2005 topps LeBron James 111 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
-  "2005 topps LeBron James 200 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 13,
-   "ref": 105.94
-  },
   "2005 topps Tom Brady 352 PSA 9": {
    "at": "2026-12-11T17:32:44.403256+00:00",
    "n": 0,
    "ref": null
+  },
+  "2005 topps Tom Brady 6": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 21,
+   "ref": 4.99
   },
   "2005 topps chrome Tom Brady 46 SGC 7.5": {
    "at": "2026-12-11T00:40:35.033249+00:00",
@@ -5296,11 +5317,6 @@
    "n": 0,
    "ref": null
   },
-  "2006 bowman LeBron James 80 refractor holo PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2006 bowman chrome Ken Griffey 81 xfractor PSA 10": {
    "at": "2026-12-11T17:53:22.343763+00:00",
    "n": 0,
@@ -5366,11 +5382,6 @@
    "n": 0,
    "ref": null
   },
-  "2006 topps LeBron James 123": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 23,
-   "ref": 19.99
-  },
   "2006 topps Tom Brady 280": {
    "at": "2026-12-11T05:31:02.184577+00:00",
    "n": 9,
@@ -5400,6 +5411,11 @@
    "at": "2026-12-11T21:00:16.541628+00:00",
    "n": 3,
    "ref": 1458.4
+  },
+  "2006 topps sp Kobe Bryant 20 red": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2006 upper deck Kobe Bryant 238": {
    "at": "2026-12-11T22:02:34.330462+00:00",
@@ -5448,6 +5464,11 @@
   },
   "2007 bowman LeBron James 23 PSA 9": {
    "at": "2026-12-11T13:44:37.232645+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "2007 bowman chrome Tom Brady BC172 refractor PSA 8": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -5508,6 +5529,11 @@
   },
   "2007 upper deck LeBron James 16 PSA 10": {
    "at": "2026-12-11T05:31:02.184577+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "2007 upper deck LeBron James 23": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -6371,6 +6397,11 @@
    "n": 14,
    "ref": 600.99
   },
+  "2015 topps chrome Tom Brady 50 refractor PSA 8": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "2015 topps finest Tom Brady 140 refractor blue PSA 9": {
    "at": "2026-12-11T16:29:45.563056+00:00",
    "n": 0,
@@ -6520,11 +6551,6 @@
    "at": "2026-12-11T02:24:24.345462+00:00",
    "n": 9,
    "ref": 72.89
-  },
-  "2017 panini donruss prizm optic LeBron James 15 silver holo PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
   },
   "2017 panini donruss prizm optic Tom Brady 32": {
    "at": "2026-12-11T04:28:44.292575+00:00",
@@ -6731,6 +6757,11 @@
    "n": 9,
    "ref": 85.0
   },
+  "2018 panini absolute Tom Brady 64 blue PSA 10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "2018 panini chronicles Shohei Ohtani 13": {
    "at": "2026-12-11T08:17:11.656581+00:00",
    "n": 0,
@@ -6805,11 +6836,6 @@
    "at": "2026-12-11T20:39:27.228310+00:00",
    "n": 3,
    "ref": 104.99
-  },
-  "2018 panini donruss optic Shohei Ohtani 180 PSA 10": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
   },
   "2018 panini donruss optic Shohei Ohtani 56": {
    "at": "2026-12-11T20:39:27.228310+00:00",
@@ -6976,11 +7002,6 @@
    "n": 11,
    "ref": 449.99
   },
-  "2018 topps Shohei Ohtani 83 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 10,
-   "ref": 315.0
-  },
   "2018 topps Shohei Ohtani A-17": {
    "at": "2026-12-11T05:10:19.717060+00:00",
    "n": 26,
@@ -7071,11 +7092,6 @@
    "n": 18,
    "ref": 975.0
   },
-  "2018 topps chrome Shohei Ohtani 150 PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 16,
-   "ref": 538.5
-  },
   "2018 topps chrome Shohei Ohtani FF-1 PSA 10": {
    "at": "2026-12-11T19:37:12.870914+00:00",
    "n": 17,
@@ -7105,6 +7121,11 @@
    "at": "2026-12-11T19:16:28.681033+00:00",
    "n": 10,
    "ref": 175.89999999999998
+  },
+  "2018 topps fire Shohei Ohtani 150 PSA 8": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 6,
+   "ref": 205.75
   },
   "2018 topps fire Shohei Ohtani FT-13 blue": {
    "at": "2026-12-11T05:51:45.875551+00:00",
@@ -7506,11 +7527,6 @@
    "n": 3,
    "ref": 75.45
   },
-  "2019 panini prizm Tom Brady 18": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 8,
-   "ref": 6.3
-  },
   "2019 panini prizm mosaic LeBron James 298 orange PSA 10": {
    "at": "2026-12-11T17:53:22.343763+00:00",
    "n": 0,
@@ -7640,11 +7656,6 @@
    "at": "2026-12-11T12:22:40.591386+00:00",
    "n": 14,
    "ref": 681.99
-  },
-  "2019 topps chrome Shohei Ohtani 1 refractor pink PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 4,
-   "ref": 219.0
   },
   "2019 topps chrome Shohei Ohtani 25 PSA 9": {
    "at": "2026-12-11T21:41:47.616972+00:00",
@@ -7826,6 +7837,11 @@
    "n": 0,
    "ref": null
   },
+  "2020 panini hoops Stephen Curry 4": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 5,
+   "ref": 18.0
+  },
   "2020 panini illusions LeBron James 12 SGC 9": {
    "at": "2026-12-11T18:14:02.334878+00:00",
    "n": 0,
@@ -7920,6 +7936,11 @@
    "at": "2026-12-11T19:57:57.280794+00:00",
    "n": 3,
    "ref": 104.94
+  },
+  "2020 panini prizm select Stephen Curry 57 orange red": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 11,
+   "ref": 7.49
   },
   "2020 panini prizm select Tom Brady 1": {
    "at": "2026-12-11T03:05:48.040889+00:00",
@@ -8073,6 +8094,11 @@
   },
   "2021 panini LeBron James 65 purple": {
    "at": "2026-12-11T17:32:44.403256+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "2021 panini Tom Brady 1 silver": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -8298,6 +8324,11 @@
   },
   "2021 panini prizm select LeBron James 100 PSA 10": {
    "at": "2026-12-11T05:31:02.184577+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "2021 panini prizm select LeBron James 195 gold wave": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -8566,11 +8597,6 @@
    "n": 27,
    "ref": 2.0
   },
-  "2022 panini chronicles LeBron James 153": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 28,
-   "ref": 1.89
-  },
   "2022 panini chronicles Shohei Ohtani 18 refractor": {
    "at": "2026-12-11T17:53:22.343763+00:00",
    "n": 0,
@@ -8685,6 +8711,11 @@
    "at": "2026-12-11T19:57:57.280794+00:00",
    "n": 3,
    "ref": 99.0
+  },
+  "2022 panini prizm Shohei Ohtani SG-3 red blue": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 20,
+   "ref": 185.26000000000002
   },
   "2022 panini prizm Tom Brady AO1 silver PSA 10": {
    "at": "2026-12-11T16:29:45.563056+00:00",
@@ -8816,6 +8847,11 @@
    "n": 0,
    "ref": null
   },
+  "2022 topps Shohei Ohtani HW100": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 23,
+   "ref": 1.99
+  },
   "2022 topps black Bobby Witt RR-7 black": {
    "at": "2026-12-11T08:17:11.656581+00:00",
    "n": 0,
@@ -8940,6 +8976,11 @@
    "at": "2026-12-11T20:18:41.376661+00:00",
    "n": 4,
    "ref": 125.0
+  },
+  "2023 contenders LeBron James 4 PSA 10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2023 contenders Victor Wembanyama 11": {
    "at": "2026-12-11T16:08:54.195454+00:00",
@@ -9191,11 +9232,6 @@
    "n": 19,
    "ref": 60.0
   },
-  "2023 panini donruss Victor Wembanyama 2": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2023 panini donruss Victor Wembanyama 220": {
    "at": "2026-12-11T17:32:44.403256+00:00",
    "n": 11,
@@ -9290,11 +9326,6 @@
    "at": "2026-12-11T05:31:02.184577+00:00",
    "n": 29,
    "ref": 2.49
-  },
-  "2023 panini donruss prizm optic Stephen Curry 17 holo": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 21,
-   "ref": 3.99
   },
   "2023 panini donruss prizm optic Stephen Curry 198 purple": {
    "at": "2026-12-11T00:19:47.413004+00:00",
@@ -9536,6 +9567,11 @@
    "n": 0,
    "ref": null
   },
+  "2023 panini phoenix Victor Wembanyama 256": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 13,
+   "ref": 9.0
+  },
   "2023 panini phoenix Victor Wembanyama 256 PSA 10": {
    "at": "2026-12-11T18:34:54.440257+00:00",
    "n": 14,
@@ -9580,11 +9616,6 @@
    "at": "2026-12-11T20:39:27.228310+00:00",
    "n": 13,
    "ref": 2.2
-  },
-  "2023 panini prizm LeBron James 3": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 14,
-   "ref": 1.85
   },
   "2023 panini prizm LeBron James PS9": {
    "at": "2026-12-11T17:11:58.010738+00:00",
@@ -9795,11 +9826,6 @@
    "at": "2026-12-11T20:18:41.376661+00:00",
    "n": 12,
    "ref": 117.0
-  },
-  "2023 panini select LeBron James 335 blue cracked ice PSA 10": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
   },
   "2023 panini select LeBron James 66": {
    "at": "2026-12-11T17:11:58.010738+00:00",
@@ -10016,11 +10042,6 @@
    "n": 0,
    "ref": null
   },
-  "2023 topps chrome Bobby Witt 176 PSA 10": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 6,
-   "ref": 90.0
-  },
   "2023 topps chrome Bobby Witt 176 refractor gold wave PSA 8": {
    "at": "2026-12-11T01:01:21.937677+00:00",
    "n": 0,
@@ -10080,6 +10101,11 @@
    "at": "2026-12-11T01:01:21.937677+00:00",
    "n": 3,
    "ref": 65.0
+  },
+  "2023 topps chrome Victor Wembanyama RR-26 PSA 9": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2023 topps chrome cosmic LeBron James 59 refractor": {
    "at": "2026-12-11T14:46:11.350335+00:00",
@@ -10661,18 +10687,8 @@
    "n": 11,
    "ref": 4.3
   },
-  "2024 panini prizm select Stephen Curry 143 scope PSA 9": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2024 panini prizm select Victor Wembanyama 229 red wave": {
    "at": "2026-12-11T18:55:40.351977+00:00",
-   "n": 0,
-   "ref": null
-  },
-  "2024 panini prizm select Victor Wembanyama 309": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
    "n": 0,
    "ref": null
   },
@@ -11451,11 +11467,6 @@
    "n": 24,
    "ref": 89.0
   },
-  "2025 topps Bobby Witt MLB-12": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 28,
-   "ref": 1.95
-  },
   "2025 topps Bobby Witt T90": {
    "at": "2026-12-11T13:03:35.517231+00:00",
    "n": 0,
@@ -11486,6 +11497,11 @@
    "n": 0,
    "ref": null
   },
+  "2025 topps LeBron James 57": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 24,
+   "ref": 2.5
+  },
   "2025 topps LeBron James CC-2": {
    "at": "2026-12-10T23:57:25.081777+00:00",
    "n": 38,
@@ -11515,11 +11531,6 @@
    "at": "2026-12-11T21:41:47.616972+00:00",
    "n": 11,
    "ref": 36.489999999999995
-  },
-  "2025 topps Shohei Ohtani 15 purple PSA 10": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
   },
   "2025 topps Shohei Ohtani 17": {
    "at": "2026-12-11T06:54:46.033484+00:00",
@@ -11611,6 +11622,11 @@
    "n": 5,
    "ref": 102.5
   },
+  "2025 topps Shohei Ohtani WS-03 PSA 10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "2025 topps Shohei Ohtani WTD-1": {
    "at": "2026-12-11T20:39:27.228310+00:00",
    "n": 18,
@@ -11695,11 +11711,6 @@
    "at": "2026-12-11T07:36:10.085081+00:00",
    "n": 20,
    "ref": 2.99
-  },
-  "2025 topps archives Ken Griffey 48": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 23,
-   "ref": 1.79
   },
   "2025 topps archives Shohei Ohtani 17 PSA 9": {
    "at": "2026-12-11T16:29:45.563056+00:00",
@@ -12136,11 +12147,6 @@
    "n": 0,
    "ref": null
   },
-  "2025 topps chrome update LeBron James SC-13": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
-  },
   "2025 topps chrome update Shohei Ohtani 6 PSA 10": {
    "at": "2026-12-11T07:36:10.085081+00:00",
    "n": 15,
@@ -12235,11 +12241,6 @@
    "at": "2026-12-11T15:27:33.652868+00:00",
    "n": 0,
    "ref": null
-  },
-  "2025 topps finest Victor Wembanyama FI-1": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 15,
-   "ref": 15.5
   },
   "2025 topps finest Victor Wembanyama S-13 xfractor": {
    "at": "2026-12-11T04:08:04.312096+00:00",
@@ -12426,11 +12427,6 @@
    "n": 0,
    "ref": null
   },
-  "2025 topps signature LeBron James 51": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 5,
-   "ref": 36.36
-  },
   "2025 topps signature LeBron James PU-1 PSA 6": {
    "at": "2026-12-11T08:58:22.896637+00:00",
    "n": 0,
@@ -12445,6 +12441,11 @@
    "at": "2026-12-11T00:18:06.325166+00:00",
    "n": 7,
    "ref": 1.29
+  },
+  "2025 topps stadium club sp stadium Victor Wembanyama TVN-10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 3,
+   "ref": 115.46
   },
   "2025 topps stadium club stadium Bobby Witt 6": {
    "at": "2026-12-11T05:31:02.184577+00:00",
@@ -12462,7 +12463,7 @@
    "ref": 3.0
   },
   "2025 topps stadium club stadium LeBron James BT-10": {
-   "at": "2026-12-11T13:24:03.859889+00:00",
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -12536,11 +12537,6 @@
    "n": 41,
    "ref": 5.32
   },
-  "2025 topps stadium club stadium Victor Wembanyama TRI-7": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 4,
-   "ref": 96.47999999999999
-  },
   "2025 topps stadium club stadium Victor Wembanyama TVN-10": {
    "at": "2026-12-11T22:02:34.330462+00:00",
    "n": 0,
@@ -12610,11 +12606,6 @@
    "at": "2026-12-11T00:19:47.413004+00:00",
    "n": 27,
    "ref": 1.74
-  },
-  "2025 topps update Shohei Ohtani US84": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 6,
-   "ref": 6.6
   },
   "2025 topps update stars Shohei Ohtani SMLB-77": {
    "at": "2026-12-11T16:08:54.195454+00:00",
@@ -13056,6 +13047,11 @@
    "n": 38,
    "ref": 1.75
   },
+  "2026 topps Tom Brady ROH-5": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 37,
+   "ref": 1.75
+  },
   "2026 topps Victor Wembanyama 1": {
    "at": "2026-12-11T21:21:02.447555+00:00",
    "n": 0,
@@ -13206,6 +13202,11 @@
    "n": 0,
    "ref": null
   },
+  "2026 topps chrome Bobby Witt 12 refractor": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 22,
+   "ref": 2.3
+  },
   "2026 topps chrome Bobby Witt 12 refractor red blue PSA 9": {
    "at": "2026-12-11T17:11:58.010738+00:00",
    "n": 0,
@@ -13350,6 +13351,11 @@
    "at": "2026-12-11T03:05:48.040889+00:00",
    "n": 5,
    "ref": 84.97999999999999
+  },
+  "2026 topps chrome Tom Brady 405": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
   },
   "2026 topps chrome allen ginter Ken Griffey 224": {
    "at": "2026-12-10T22:55:09.470850+00:00",
@@ -13566,6 +13572,11 @@
    "n": 0,
    "ref": null
   },
+  "2026 topps hoops LeBron James 265 blue green": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "2026 topps hoops LeBron James 265 orange": {
    "at": "2026-12-11T01:42:55.700736+00:00",
    "n": 0,
@@ -13585,11 +13596,6 @@
    "at": "2026-12-11T03:05:48.040889+00:00",
    "n": 0,
    "ref": null
-  },
-  "2026 topps hoops LeBron James BH-20": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 5,
-   "ref": 10.99
   },
   "2026 topps hoops LeBron James EN-13": {
    "at": "2026-12-11T19:57:57.280794+00:00",
@@ -13666,6 +13672,11 @@
    "n": 16,
    "ref": 5.99
   },
+  "2026 topps now Bobby Witt USA04 PSA 10": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
+   "n": 0,
+   "ref": null
+  },
   "2026 topps now LeBron James OS3 PSA 10": {
    "at": "2026-12-11T18:34:54.440257+00:00",
    "n": 8,
@@ -13708,6 +13719,11 @@
   },
   "2026 topps sp Stephen Curry SO-14 gold": {
    "at": "2026-12-11T19:37:12.870914+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "2026 topps sp Tom Brady C-11": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -13898,6 +13914,11 @@
   },
   "bowman chrome Bobby Witt 1 refractor blue mojo": {
    "at": "2026-12-11T20:18:41.376661+00:00",
+   "n": 0,
+   "ref": null
+  },
+  "bowman chrome Shohei Ohtani 46 refractor": {
+   "at": "2026-12-11T22:23:21.973596+00:00",
    "n": 0,
    "ref": null
   },
@@ -14120,11 +14141,6 @@
    "at": "2026-12-11T05:10:19.717060+00:00",
    "n": 3,
    "ref": 59.12
-  },
-  "topps stadium club stadium Victor Wembanyama TVN-11": {
-   "at": "2026-12-10T22:13:46.203793+00:00",
-   "n": 0,
-   "ref": null
   },
   "upper deck Ken Griffey 50": {
    "at": "2026-12-11T14:05:03.391916+00:00",
@@ -14999,43 +15015,230 @@
  },
  "last_error_alert": "2026-11-29",
  "last_run_log": [
-  "[2026-12-11 22:02:35] eBay: 50 listings for Michael Jordan",
-  "[2026-12-11 22:02:35] eBay: 50 listings for Shohei Ohtani",
-  "[2026-12-11 22:02:36] eBay: 50 listings for Victor Wembanyama",
-  "[2026-12-11 22:02:36] eBay: 50 listings for Kobe Bryant",
-  "[2026-12-11 22:02:37] eBay: 50 listings for LeBron James",
-  "[2026-12-11 22:02:37] eBay: 50 listings for Stephen Curry",
-  "[2026-12-11 22:02:38] eBay: 50 listings for Tom Brady",
-  "[2026-12-11 22:02:38] eBay: 50 listings for Ken Griffey Jr",
-  "[2026-12-11 22:02:39] eBay: 50 listings for Bobby Witt Jr",
-  "[2026-12-11 22:02:39] 55 new listings queued, 261 in queue",
-  "[2026-12-11 22:02:43] 156 auctions ending soon with <= 5 bids",
-  "[2026-12-11 22:03:07] pre-checked 35 on eBay; dropped 18 priced like everyone else",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 1996 Upper Deck - Amazing Greats Ken Griffey Jr #AG1 ",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2025-26 Topps NBA Hoops - Victor Wembanyama #30  SGC 9 San A",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2024-25 Prizm Basketball LeBron James Lakers #130 Image Trop",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Topps 2021 Project 70 1986 Insert Shohei Ohtani #454 /7102 B",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2025-26 Stadium Club #TVN-5 Stephen Curry Triumvirates Golde",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Fleer 1989 Fleer Ken Griffey Jr Rookie #548 Seattle Mariners",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Panini 2023-24 NBA Hoops Premium Stock Stephen Curry #192 Si",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2026 Bowman Shohei Ohtani Electric Sluggers Refractor #ES-18",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: JERSEY MATCH LeBron James 2023-24 Hoops Hyper Red 23/99 Lake",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Pinnacle 1996 Team Pinnacle Ken Griffey Jr Reggie Sanders #6",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2026 Bowman Shohei Ohtani Power Cords Refractor #PC-11 PSA 1",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2025-26 Topps Bob Ross NBA Over The Mountains OTM-1 Insert S",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Topps 2026 Series 1 2025 All Topps Team Bobby Witt Jr. ATT-5",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2023 Panini Donruss Optic Victor Wembanyama #225 Holo PSA 9",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2026 Topps Chrome Update Bobby Witt Jr All Star Game SSP Ima",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2025 Topps Stadium Club Victor Wembanyama Spurs The TVN-10 /",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2012 Panini Prizm Tom Brady #116 BGS 9.5 Beckett Graded New ",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 1981-82 TOPPS NBA BASKETBALL JOE BRYANT CLIPPERS (KOBE'S DAD",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Upper Deck 2006-07 Kobe Bryant Los Angeles Lakers #238 NBA B",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Tom Brady 2005 Donruss Elite #PT-20 Passing The Torch Red 47",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: Topps Shohei Ohtani GMA 10 2021 Topps Holiday #HW80 Graded B",
-  "[2026-12-11 22:03:20]   no sold-price confirmation: 2020-21 Panini Donruss Blue Laser /49 LeBron James #12 May G",
-  "[2026-12-11 22:03:20] done: 0 deal alert(s) sent (comparing to other eBay listings)"
+  "[2026-12-11 22:23:22] eBay: 50 listings for Michael Jordan",
+  "[2026-12-11 22:23:23] eBay: 50 listings for Shohei Ohtani",
+  "[2026-12-11 22:23:23] eBay: 50 listings for Victor Wembanyama",
+  "[2026-12-11 22:23:24] eBay: 50 listings for Kobe Bryant",
+  "[2026-12-11 22:23:24] eBay: 50 listings for LeBron James",
+  "[2026-12-11 22:23:25] eBay: 50 listings for Stephen Curry",
+  "[2026-12-11 22:23:25] eBay: 50 listings for Tom Brady",
+  "[2026-12-11 22:23:25] eBay: 50 listings for Ken Griffey Jr",
+  "[2026-12-11 22:23:26] eBay: 50 listings for Bobby Witt Jr",
+  "[2026-12-11 22:23:26] 50 new listings queued, 276 in queue",
+  "[2026-12-11 22:23:30] 149 auctions ending soon with <= 5 bids",
+  "[2026-12-11 22:23:51] pre-checked 35 on eBay; dropped 11 priced like everyone else",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2003 TOPPS COLLECTION #221 LEBRON JAMES ROOKIE RC PSA 7",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 1989 Upper Deck Ken Griffey Jr. ROOKIE #1 PSA 9 MINT",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Fleer 1996-97 Metal Kobe Bryant Fresh Foundation #137 Rookie",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Bowman Chrome Shohei Ohtani No 46 Refractor - Los Angeles Do",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: \u27282003 UPPER DECK \u26be\ufe0f PATCH COLLECTION \u2b50\ufe0fMVPS PATCHES KEN GRIF",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2026 Topps Now World Baseball Classic #USA04 Bobby Witt Jr. ",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2007 Upper Deck LeBron James #23 Trading Card (#6/10) Clevel",
+  "[2026-12-11 22:24:05]   vetoed by sold comps: $89.95 vs sold median $96.00 (27): Upper Deck 1989 Star Rookie Ken Griffey Jr Seattle Mariners ",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Panini Mosaic 2023-24 Victor Wembanyama RC Green Mosaic Priz",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Topps 2023-24 Topps Chrome Roundball Royalty Victor Wembanya",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2026 Topps Chrome Bobby Witt Jr. Celebracion Insert CT-20 Ka",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2025 Topps Dynamic Duals #WS-03 Shohei Ohtani Mookie Betts W",
+  "[2026-12-11 22:24:05]   vetoed by sold comps: $150.00 vs sold median $96.00 (27): 1989 Upper Deck - Star Rookie Ken Griffey Jr #1 (RC)",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Topps 2026 Topps Chrome Football Tom Brady #405 Base Set Buc",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2015 TOPPS CHROME PULSAR REFRACTOR #50 TOM BRADY PSA 8",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: Topps Midnight 2026 Drake Maye Tom Brady Patriots #C-11 Cons",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2026-27 Topps NBA Hoops LeBron James Pixel Burst Green Blue ",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2021-22 Panini Select Premier Level LeBron James Gold Wave P",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2007 BOWMAN CHROME REFRACTOR #BC172 TOM BRADY PSA 8",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2018 Panini Absolute - Tom Brady #64 Spectrum Blue COLOR MAT",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2023 CONTENDERS SUPERSTAR DIE-CUTS #4 LEBRON JAMES PSA 10",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 1996-97 Fleer Prize Lucky 13 Kobe Bryant #13 PSA 8 Rookie RC",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2025-26 Topps Stadium Club LeBron James Beam Team #BT-10 LA ",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2001 SPX #38 KOBE BRYANT PSA 10",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2003 Fleer Skybox Limited Edition Sky's The Limit Lebron Jam",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 1997 Skybox E-x2000 - Ken Griffey Jr #40",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2021 Panini NFL Sticker & Card Collection - Tom Brady #1 Sil",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 2006-07 Topps Turkey Red Kobe Bryant #20 RED Parallel SP Los",
+  "[2026-12-11 22:24:05]   no sold-price confirmation: 1989 Donruss #33 RC Ken Griffey Jr (Error No . After Inc Pur",
+  "[2026-12-11 22:24:05] done: 0 deal alert(s) sent (comparing to other eBay listings)"
  ],
  "queue": [
+  {
+   "condition": "Ungraded",
+   "found_at": "2026-12-11T22:23:23.183977+00:00",
+   "id": "v1|366875856992|0",
+   "image": "https://i.ebayimg.com/images/g/ydAAAeSw1RBrHHOa/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 285.0,
+   "query": "2026 topps chrome update Shohei Ohtani USC88 refractor purple",
+   "shipping": 0.0,
+   "title": "2026 Topps Chrome Update Shohei Ohtani #USC88 Purple Refractor /75 Dodgers",
+   "url": "https://www.ebay.com/itm/366875856992?_skw=Shohei+Ohtani&hash=item556b815060:g:ydAAAeSw1RBrHHOa"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:23.183974+00:00",
+   "id": "v1|900163973181|0",
+   "image": "https://i.ebayimg.com/images/g/7PEAAeSwyIlrHHQu/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 149.0,
+   "query": "2019 topps chrome Shohei Ohtani 1 PSA 10",
+   "shipping": 5.99,
+   "title": "2019 TOPPS CHROME #1 SHOHEI OHTANI PSA 10",
+   "url": "https://www.ebay.com/itm/900163973181?_skw=Shohei+Ohtani&hash=itemd195f4303d:g:7PEAAeSwyIlrHHQu"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:23.183973+00:00",
+   "id": "v1|227657987566|0",
+   "image": "https://i.ebayimg.com/images/g/1I0AAeSwuzprHHQX/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 259.99,
+   "query": "2018 finest Shohei Ohtani 100 PSA 9",
+   "shipping": 0.0,
+   "title": "PSA 9 2018 Finest Shohei Ohtani #100 RC",
+   "url": "https://www.ebay.com/itm/227657987566?_skw=Shohei+Ohtani&hash=item35017935ee:g:1I0AAeSwuzprHHQX"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:23.183959+00:00",
+   "id": "v1|900163978244|0",
+   "image": "https://i.ebayimg.com/images/g/l8kAAeSwBq9rHHVq/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 50.0,
+   "query": "2024 topps now Shohei Ohtani 723 PSA 10",
+   "shipping": 5.99,
+   "title": "2024 TOPPS NOW #723 SHOHEI OHTANI PSA 10",
+   "url": "https://www.ebay.com/itm/900163978244?_skw=Shohei+Ohtani&hash=itemd195f44404:g:l8kAAeSwBq9rHHVq"
+  },
+  {
+   "condition": "Ungraded",
+   "found_at": "2026-12-11T22:23:23.183952+00:00",
+   "id": "v1|336938883584|0",
+   "image": "https://i.ebayimg.com/images/g/7uoAAeSwRz9rHHYY/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 74.99,
+   "query": "2026 topps Shohei Ohtani 200 gold",
+   "shipping": 5.47,
+   "title": "2026 Topps Series 1 #200 Shohei Ohtani Gold 1948/2026 Los Angeles Dodgers",
+   "url": "https://www.ebay.com/itm/336938883584?_skw=Shohei+Ohtani&hash=item4e731f5a00:g:7uoAAeSwRz9rHHYY"
+  },
+  {
+   "condition": "Ungraded",
+   "found_at": "2026-12-11T22:23:23.183936+00:00",
+   "id": "v1|960300727531|0",
+   "image": "https://i.ebayimg.com/images/g/8PgAAeSwbQJrHHaX/s-l225.jpg",
+   "player": "Shohei Ohtani",
+   "price": 59.99,
+   "query": "2022 topps chrome black Shohei Ohtani 1 black",
+   "shipping": 6.0,
+   "title": "Shohei Ohtani 2022 Topps Chrome Sonic #1 Black & White RayWave",
+   "url": "https://www.ebay.com/itm/960300727531?_skw=Shohei+Ohtani&hash=itemdf96623ceb:g:8PgAAeSwbQJrHHaX"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721782+00:00",
+   "id": "v1|940162192086|0",
+   "image": "https://i.ebayimg.com/images/g/kQUAAeSwbT5rHG~T/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 70.0,
+   "query": "1991 hoops Michael Jordan 579 PSA 9",
+   "shipping": 0.0,
+   "title": "1991-92 NBA Hoops USA Basketball Michael Jordan Base Set #579 PSA 9",
+   "url": "https://www.ebay.com/itm/940162192086?_skw=Michael+Jordan&hash=itemdae60892d6:g:kQUAAeSwbT5rHG~T"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721780+00:00",
+   "id": "v1|257894647531|0",
+   "image": "https://i.ebayimg.com/images/g/1QgAAeSwRz9rHHIu/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 50.0,
+   "query": "1991 hoops Michael Jordan 5 SGC 8.5",
+   "shipping": 0.0,
+   "title": "1991-92 NBA Hoops McDonald's - Michael Jordan #5 SGC 8.5 Graded Bulls",
+   "url": "https://www.ebay.com/itm/257894647531?_skw=Michael+Jordan&hash=item3c0bb806eb:g:1QgAAeSwRz9rHHIu"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721779+00:00",
+   "id": "v1|117565922408|0",
+   "image": "https://i.ebayimg.com/images/g/vWUAAeSwDDNrHHJ4/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 125.0,
+   "query": "1995 skybox Michael Jordan 278 PSA 6",
+   "shipping": 5.99,
+   "title": "1995 SKYBOX PREMIUM #278 MICHAEL JORDAN PSA 6",
+   "url": "https://www.ebay.com/itm/117565922408?_skw=Michael+Jordan&hash=item1b5f799c68:g:vWUAAeSwDDNrHHJ4"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721777+00:00",
+   "id": "v1|880198748206|0",
+   "image": "https://i.ebayimg.com/images/g/0oMAAeSwK6FrHHLy/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 110.0,
+   "query": "2009 upper deck Michael Jordan 54 PSA 9",
+   "shipping": 0.0,
+   "title": "2009-10 Upper Deck Jordan Legacy Hall of Fame Edition - Michael Jordan #54 PSA 9",
+   "url": "https://www.ebay.com/itm/880198748206?_skw=Michael+Jordan&hash=itemccefef082e:g:0oMAAeSwK6FrHHLy"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721774+00:00",
+   "id": "v1|801032501577|0",
+   "image": "https://i.ebayimg.com/images/g/v2IAAeSwF45rHG3r/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 299.99,
+   "query": "1995 choice Michael Jordan C30 gold SGC 9.5",
+   "shipping": 0.0,
+   "title": "1995-96 UD Collector's Choice Prize Gold Crash Game Michael Jordan #C30 SGC 9.5",
+   "url": "https://www.ebay.com/itm/801032501577?_skw=Michael+Jordan&hash=itemba8141f949:g:v2IAAeSwF45rHG3r"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721768+00:00",
+   "id": "v1|257894665620|0",
+   "image": "https://i.ebayimg.com/images/g/2YgAAeSwk-9rHHWw/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 120.0,
+   "query": "1992 upper deck Michael Jordan 118 PSA 9",
+   "shipping": 4.99,
+   "title": "1992-93 Upper Deck International Italian Michael Jordan #118 PSA 9 MINT HOF 0tt3",
+   "url": "https://www.ebay.com/itm/257894665620?_skw=Michael+Jordan&hash=item3c0bb84d94:g:2YgAAeSwk-9rHHWw"
+  },
+  {
+   "condition": "Ungraded",
+   "found_at": "2026-12-11T22:23:22.721766+00:00",
+   "id": "v1|128246506564|0",
+   "image": "https://i.ebayimg.com/images/g/95EAAeSwJ05rHHXU/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 149.99,
+   "query": "1988 fleer Michael Jordan 17",
+   "shipping": 0.0,
+   "title": "Fleer 1988-89 Michael Jordan #17 Chicago Bulls *please read*",
+   "url": "https://www.ebay.com/itm/128246506564?_skw=Michael+Jordan&hash=item1ddc166444:g:95EAAeSwJ05rHHXU"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721762+00:00",
+   "id": "v1|900163986265|0",
+   "image": "https://i.ebayimg.com/images/g/6gkAAeSwRHJrHHaa/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 269.69,
+   "query": "2009 Michael Jordan 11 gold PSA 10",
+   "shipping": 5.99,
+   "title": "2009 UD JORDAN LEGACY GOLD #11 MICHAEL JORDAN PSA 10",
+   "url": "https://www.ebay.com/itm/900163986265?_skw=Michael+Jordan&hash=itemd195f46359:g:6gkAAeSwRHJrHHaa"
+  },
+  {
+   "condition": "Graded",
+   "found_at": "2026-12-11T22:23:22.721743+00:00",
+   "id": "v1|336938886942|0",
+   "image": "https://i.ebayimg.com/images/g/49AAAeSwr1prHHU-/s-l225.jpg",
+   "player": "Michael Jordan",
+   "price": 225.0,
+   "query": "1999 upper deck Michael Jordan 24 SGC 10",
+   "shipping": 0.0,
+   "title": "1999 Upper Deck Michael Jordan Athlete of the Century #24 SGC 10 / POP 10",
+   "url": "https://www.ebay.com/itm/336938886942?_skw=Michael+Jordan&hash=item4e731f671e:g:49AAAeSwr1prHHU-"
+  },
   {
    "condition": "Graded",
    "found_at": "2026-12-11T22:02:35.780155+00:00",
@@ -17803,7 +18006,6 @@
   "a:v1|128224949842|0": "2026-12-10T08:27:45.036023+00:00",
   "a:v1|128225777052|0": "2026-12-10T19:07:04.212492+00:00",
   "a:v1|128227669539|0": "2026-12-11T17:32:44.403256+00:00",
-  "a:v1|128227991017|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|128228029023|0": "2026-12-08T22:34:04.105341+00:00",
   "a:v1|128228147713|0": "2026-12-09T00:18:50.776480+00:00",
   "a:v1|128228148153|0": "2026-12-09T00:18:50.776480+00:00",
@@ -17883,8 +18085,6 @@
   "a:v1|137974041856|0": "2026-12-09T23:46:51.292069+00:00",
   "a:v1|137974883725|0": "2026-12-10T06:22:51.284930+00:00",
   "a:v1|137976846518|0": "2026-12-10T23:15:50.786684+00:00",
-  "a:v1|137979545644|0": "2026-12-08T22:13:11.191991+00:00",
-  "a:v1|137979551074|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|137979867342|0": "2026-12-09T00:40:35.417468+00:00",
   "a:v1|137980589678|0": "2026-12-09T07:15:34.570899+00:00",
   "a:v1|137980620837|0": "2026-12-09T07:15:34.570899+00:00",
@@ -18166,12 +18366,13 @@
   "a:v1|198844904960|0": "2026-12-11T15:48:15.961428+00:00",
   "a:v1|198844973673|0": "2026-12-11T16:29:45.563056+00:00",
   "a:v1|198845484904|0": "2026-12-11T21:41:47.616972+00:00",
+  "a:v1|198845533534|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|198846001453|0": "2026-12-10T04:39:20.449224+00:00",
   "a:v1|198847139619|0": "2026-12-10T15:39:02.585276+00:00",
+  "a:v1|198849814251|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|206688704150|0": "2026-12-11T03:26:33.086944+00:00",
   "a:v1|206726941854|0": "2026-12-10T01:10:53.826020+00:00",
   "a:v1|206737199794|0": "2026-12-10T15:18:25.157996+00:00",
-  "a:v1|206740124723|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|206740165336|0": "2026-12-08T22:34:04.105341+00:00",
   "a:v1|206740165629|0": "2026-12-08T22:34:04.105341+00:00",
   "a:v1|206740282254|0": "2026-12-08T23:37:16.893147+00:00",
@@ -18317,10 +18518,6 @@
   "a:v1|237215476209|0": "2026-12-09T13:44:58.602656+00:00",
   "a:v1|237215626974|0": "2026-12-09T15:28:42.856164+00:00",
   "a:v1|237219413771|0": "2026-12-09T03:05:45.810911+00:00",
-  "a:v1|237220769037|0": "2026-12-08T22:13:11.191991+00:00",
-  "a:v1|237220769206|0": "2026-12-08T22:13:11.191991+00:00",
-  "a:v1|237220769968|0": "2026-12-08T22:13:11.191991+00:00",
-  "a:v1|237220771598|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|237220841416|0": "2026-12-08T22:55:48.456406+00:00",
   "a:v1|237221408630|0": "2026-12-09T04:50:22.780773+00:00",
   "a:v1|237221482676|0": "2026-12-09T05:31:48.858428+00:00",
@@ -18414,7 +18611,6 @@
   "a:v1|257883964410|0": "2026-12-10T16:20:18.160104+00:00",
   "a:v1|257884122808|0": "2026-12-10T19:07:04.212492+00:00",
   "a:v1|257884269804|0": "2026-12-10T21:32:11.740470+00:00",
-  "a:v1|257884360037|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|257884490850|0": "2026-12-11T00:18:06.325166+00:00",
   "a:v1|257884657969|0": "2026-12-11T03:26:33.086944+00:00",
   "a:v1|257884669930|0": "2026-12-11T03:47:15.769251+00:00",
@@ -18494,6 +18690,7 @@
   "a:v1|267863536226|0": "2026-12-11T17:53:22.343763+00:00",
   "a:v1|267863641503|0": "2026-12-11T20:18:41.376661+00:00",
   "a:v1|267863710393|0": "2026-12-11T21:21:02.447555+00:00",
+  "a:v1|267863767107|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|267863920077|0": "2026-12-10T02:55:22.155250+00:00",
   "a:v1|267864941573|0": "2026-12-11T09:59:21.642288+00:00",
   "a:v1|267865261863|0": "2026-12-11T17:32:44.403256+00:00",
@@ -18502,7 +18699,6 @@
   "a:v1|287771095614|0": "2026-12-11T05:52:47.729643+00:00",
   "a:v1|287772136348|0": "2026-12-09T06:54:50.551749+00:00",
   "a:v1|287772314043|0": "2026-12-11T17:32:44.403256+00:00",
-  "a:v1|287772760236|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|287772791762|0": "2026-12-08T22:35:03.672245+00:00",
   "a:v1|287773243480|0": "2026-12-09T03:47:17.466124+00:00",
   "a:v1|287773434346|0": "2026-12-09T05:31:48.858428+00:00",
@@ -19281,6 +19477,7 @@
   "a:v1|840192466364|0": "2026-12-11T19:57:57.280794+00:00",
   "a:v1|840192687162|0": "2026-12-11T22:02:34.330462+00:00",
   "a:v1|840192690169|0": "2026-12-11T22:02:34.330462+00:00",
+  "a:v1|840192728232|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|840194134607|0": "2026-12-10T10:09:57.808010+00:00",
   "a:v1|840195050808|0": "2026-12-10T18:24:40.340093+00:00",
   "a:v1|840195420534|0": "2026-12-10T22:13:46.203793+00:00",
@@ -19291,7 +19488,6 @@
   "a:v1|860189792848|0": "2026-12-10T09:08:44.217845+00:00",
   "a:v1|860190545639|0": "2026-12-10T14:37:01.483166+00:00",
   "a:v1|860191174236|0": "2026-12-10T19:07:04.212492+00:00",
-  "a:v1|860194978659|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|860195013888|0": "2026-12-08T22:34:04.105341+00:00",
   "a:v1|860195099368|0": "2026-12-08T23:16:30.654886+00:00",
   "a:v1|860195100372|0": "2026-12-08T23:16:30.654886+00:00",
@@ -19423,8 +19619,6 @@
   "a:v1|880169058169|0": "2026-12-09T02:03:36.384627+00:00",
   "a:v1|880169058252|0": "2026-12-09T02:03:36.384627+00:00",
   "a:v1|880169473538|0": "2026-12-09T03:47:17.466124+00:00",
-  "a:v1|880169550432|0": "2026-12-08T22:13:11.191991+00:00",
-  "a:v1|880169552184|0": "2026-12-08T22:13:11.191991+00:00",
   "a:v1|880169618758|0": "2026-12-08T22:55:48.456406+00:00",
   "a:v1|880169620010|0": "2026-12-08T22:55:48.456406+00:00",
   "a:v1|880169620130|0": "2026-12-08T22:55:48.456406+00:00",
@@ -19548,6 +19742,7 @@
   "a:v1|900151385631|0": "2026-12-11T22:02:34.330462+00:00",
   "a:v1|920198038853|0": "2026-12-09T13:24:31.730496+00:00",
   "a:v1|920203130817|0": "2026-12-10T23:15:50.786684+00:00",
+  "a:v1|920207157310|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|920207317077|0": "2026-12-08T23:16:30.654886+00:00",
   "a:v1|920207630791|0": "2026-12-09T01:01:24.222015+00:00",
   "a:v1|920207630925|0": "2026-12-09T01:01:24.222015+00:00",
@@ -19638,10 +19833,12 @@
   "a:v1|920218758305|0": "2026-12-09T18:35:10.946736+00:00",
   "a:v1|920218968006|0": "2026-12-11T20:18:41.376661+00:00",
   "a:v1|920219029194|0": "2026-12-11T20:39:27.228310+00:00",
+  "a:v1|920219271330|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|920220210837|0": "2026-12-10T04:18:39.135216+00:00",
   "a:v1|920220376847|0": "2026-12-10T05:20:46.597322+00:00",
   "a:v1|920222823291|0": "2026-12-10T22:34:27.083732+00:00",
   "a:v1|920223116462|0": "2026-12-11T00:40:35.033249+00:00",
+  "a:v1|920225824684|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|940132219506|0": "2026-12-09T19:16:35.444312+00:00",
   "a:v1|940134267936|0": "2026-12-11T01:01:21.937677+00:00",
   "a:v1|940134269468|0": "2026-12-11T01:01:21.937677+00:00",
@@ -19756,6 +19953,7 @@
   "a:v1|960274111268|0": "2026-12-11T21:00:16.541628+00:00",
   "a:v1|960274140017|0": "2026-12-11T21:21:02.447555+00:00",
   "a:v1|960274317685|0": "2026-12-09T22:23:58.945969+00:00",
+  "a:v1|960274318861|0": "2026-12-11T22:23:21.973596+00:00",
   "a:v1|960276002285|0": "2026-12-10T09:08:44.217845+00:00",
   "a:v1|960278265111|0": "2026-12-10T23:36:42.816888+00:00",
   "a:v1|960278519735|0": "2026-12-11T01:22:01.449310+00:00",
@@ -19764,9 +19962,6 @@
   "v1|117559629033|0": "2026-12-10T23:15:50.786684+00:00",
   "v1|117559629038|0": "2026-12-10T23:15:50.786684+00:00",
   "v1|117562041525|0": "2026-12-10T23:15:50.786684+00:00",
-  "v1|117562248552|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|117562258216|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|117562266112|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|117562270020|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|117562276864|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|117562281395|0": "2026-12-08T22:34:04.105341+00:00",
@@ -20392,10 +20587,10 @@
   "v1|117565907505|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|117565913665|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|117565913688|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|117565922408|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|117565924432|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|128239869622|0": "2026-12-10T17:22:29.944869+00:00",
   "v1|128239869623|0": "2026-12-10T17:22:29.944869+00:00",
-  "v1|128240897194|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|128240909099|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|128240921605|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|128240929868|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|128240942761|0": "2026-12-08T22:34:04.105341+00:00",
@@ -20798,12 +20993,15 @@
   "v1|128246429606|0": "2026-12-11T21:21:02.447555+00:00",
   "v1|128246441774|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|128246448347|0": "2026-12-11T21:41:47.616972+00:00",
+  "v1|128246459446|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|128246464272|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|128246475051|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|128246487127|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|128246499278|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|128246505825|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|128246506564|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|137993838390|0": "2026-12-09T01:42:51.591962+00:00",
   "v1|137994263714|0": "2026-12-10T01:52:13.730425+00:00",
-  "v1|137994577450|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|137994595376|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|137994627672|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|137994649942|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|137994652397|0": "2026-12-08T22:55:48.456406+00:00",
@@ -21065,6 +21263,9 @@
   "v1|138001457278|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|138001462361|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|138001464749|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|138001493516|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|138001504038|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|138001519985|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|147712484877|0": "2026-12-09T15:07:32.890996+00:00",
   "v1|147718430140|0": "2026-12-11T15:06:47.296327+00:00",
   "v1|147719071832|0": "2026-12-09T00:18:50.776480+00:00",
@@ -21426,10 +21627,10 @@
   "v1|147724877094|0": "2026-12-11T21:21:02.447555+00:00",
   "v1|147724913734|0": "2026-12-11T21:21:02.447555+00:00",
   "v1|147724959568|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|147724971478|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|147724993517|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|168913944555|0": "2026-12-09T02:03:36.384627+00:00",
   "v1|168914027221|0": "2026-12-11T16:08:54.195454+00:00",
-  "v1|168914123287|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|168914126905|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|168914136263|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|168914158730|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|168914188116|0": "2026-12-08T22:55:48.456406+00:00",
@@ -21876,11 +22077,13 @@
   "v1|168921219670|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|168921227443|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|168921227772|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|168921240353|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|168921243377|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|168921243378|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|198854103260|0": "2026-12-09T16:10:05.849969+00:00",
   "v1|198854125147|0": "2026-12-10T18:24:40.340093+00:00",
   "v1|198854670464|0": "2026-12-09T01:01:24.222015+00:00",
   "v1|198854670478|0": "2026-12-09T01:01:24.222015+00:00",
-  "v1|198854736024|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|198854773796|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|198854777325|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|198854789218|0": "2026-12-08T22:34:04.105341+00:00",
@@ -22168,13 +22371,6 @@
   "v1|198862348596|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|198862358266|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|206753341211|0": "2026-12-09T01:01:24.222015+00:00",
-  "v1|206756192317|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756206719|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756229043|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756229044|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756229057|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756229059|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|206756229093|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|206756231551|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|206756315793|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|206756317697|0": "2026-12-08T22:55:48.456406+00:00",
@@ -22448,9 +22644,9 @@
   "v1|206763852426|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|206763861160|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|206763871757|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|206763897200|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|206763898201|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|227652092008|0": "2026-12-11T16:08:54.195454+00:00",
-  "v1|227653168799|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|227653169280|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|227653199298|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|227653199299|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|227653206489|0": "2026-12-08T22:34:04.105341+00:00",
@@ -22787,6 +22983,13 @@
   "v1|227657970026|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|227657972037|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|227657974959|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|227657976238|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227657978816|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227657982134|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227657987566|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227657996935|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227657999186|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|227658005159|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|237226708569|0": "2026-12-09T14:05:27.317516+00:00",
   "v1|237226708579|0": "2026-12-09T14:05:27.317516+00:00",
   "v1|237226708581|0": "2026-12-09T14:05:27.317516+00:00",
@@ -22811,7 +23014,6 @@
   "v1|237228310319|0": "2026-12-09T03:47:17.466124+00:00",
   "v1|237231839652|0": "2026-12-09T04:08:02.463399+00:00",
   "v1|237234734297|0": "2026-12-09T07:57:12.570725+00:00",
-  "v1|237236238707|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|237236328513|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|237236329478|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|237236330763|0": "2026-12-08T22:55:48.456406+00:00",
@@ -23326,11 +23528,6 @@
   "v1|237242898260|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|257889808432|0": "2026-12-11T14:25:34.375617+00:00",
   "v1|257889999485|0": "2026-12-10T05:00:00.978433+00:00",
-  "v1|257890821558|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|257890822512|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|257890825437|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|257890836484|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|257890837055|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|257890849711|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|257890865812|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|257890871415|0": "2026-12-08T22:55:48.456406+00:00",
@@ -23681,9 +23878,13 @@
   "v1|257894630172|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|257894631582|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|257894641243|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|257894647531|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|257894651549|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|257894651551|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|257894657166|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|257894665620|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|267844080275|0": "2026-12-10T09:49:34.545888+00:00",
   "v1|267866633743|0": "2026-12-09T01:01:24.222015+00:00",
-  "v1|267867296445|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|267867334013|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|267867334023|0": "2026-12-09T02:03:36.384627+00:00",
   "v1|267867340399|0": "2026-12-08T23:16:30.654886+00:00",
@@ -24321,9 +24522,6 @@
   "v1|307323578575|0": "2026-12-09T02:24:17.340098+00:00",
   "v1|307324353079|0": "2026-12-09T02:03:36.384627+00:00",
   "v1|307324917202|0": "2026-12-10T02:12:54.628234+00:00",
-  "v1|307325221221|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|307325231112|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|307325231500|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|307325243640|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|307325244824|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|307325248995|0": "2026-12-08T22:34:04.105341+00:00",
@@ -24987,12 +25185,11 @@
   "v1|307330740802|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|307330740833|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|307330742365|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|307330747731|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|307330755738|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|307330757908|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|307330762297|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|327498685814|0": "2026-12-11T16:29:45.563056+00:00",
-  "v1|327498971443|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|327498972071|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|327498972098|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|327498989920|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|327498991045|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|327499039331|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|327499049864|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|327499050637|0": "2026-12-08T22:55:48.456406+00:00",
@@ -25325,15 +25522,12 @@
   "v1|327503879390|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|327503896470|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|327503896695|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|327503931622|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|336925215417|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|336932766499|0": "2026-12-10T02:12:54.628234+00:00",
   "v1|336933118960|0": "2026-12-09T08:17:56.086247+00:00",
   "v1|336933118967|0": "2026-12-09T18:14:26.872592+00:00",
   "v1|336933118969|0": "2026-12-09T18:14:26.872592+00:00",
-  "v1|336934582349|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|336934584278|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|336934591101|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|336934595343|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|336934600021|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|336934628025|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|336934644260|0": "2026-12-08T23:16:30.654886+00:00",
@@ -25675,11 +25869,11 @@
   "v1|336938832344|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|336938838562|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|336938859507|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|336938876239|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|336938876357|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|336938883584|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|336938886942|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|366868821916|0": "2026-12-09T00:18:50.776480+00:00",
-  "v1|366868945482|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|366868968311|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|366868977590|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|366868977666|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|366868996160|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|366869001680|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|366869032160|0": "2026-12-08T22:55:48.456406+00:00",
@@ -26040,8 +26234,8 @@
   "v1|366875804131|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|366875810016|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|366875812461|0": "2026-12-11T21:41:47.616972+00:00",
+  "v1|366875856992|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|377714868613|0": "2026-12-09T15:07:32.890996+00:00",
-  "v1|377716076919|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|377716124251|0": "2026-12-09T00:18:50.776480+00:00",
   "v1|377716138550|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|377716144826|0": "2026-12-08T22:34:04.105341+00:00",
@@ -26373,10 +26567,10 @@
   "v1|377725033065|0": "2026-12-11T21:21:02.447555+00:00",
   "v1|377725038166|0": "2026-12-11T21:21:02.447555+00:00",
   "v1|377725089760|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|377725099342|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|377725111814|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|407417608031|0": "2026-12-10T20:09:14.492635+00:00",
   "v1|407418096598|0": "2026-12-10T03:16:01.481053+00:00",
-  "v1|407420402007|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|407420402346|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|407420448423|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|407420451397|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|407420462987|0": "2026-12-08T22:55:48.456406+00:00",
@@ -26919,8 +27113,6 @@
   "v1|407427686351|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|800917025791|0": "2026-12-10T02:12:54.628234+00:00",
   "v1|801012131471|0": "2026-12-09T02:24:17.340098+00:00",
-  "v1|801020418798|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|801020453934|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|801020474049|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|801020496057|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|801020511582|0": "2026-12-08T22:34:04.105341+00:00",
@@ -27542,8 +27734,12 @@
   "v1|801032436995|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|801032443527|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|801032455923|0": "2026-12-11T22:02:34.330462+00:00",
-  "v1|820454804841|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|820454846577|0": "2026-12-08T22:13:11.191991+00:00",
+  "v1|801032496876|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|801032501577|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|801032501580|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|801032502775|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|801032506395|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|801032508440|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|820454852360|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|820454858320|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|820454883205|0": "2026-12-08T22:34:04.105341+00:00",
@@ -27934,8 +28130,9 @@
   "v1|820468383159|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|820468390026|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|820468424524|0": "2026-12-11T21:41:47.616972+00:00",
+  "v1|820468486329|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|820468500438|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|840201670056|0": "2026-12-09T03:47:17.466124+00:00",
-  "v1|840203978107|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|840204024853|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|840204034006|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|840204073485|0": "2026-12-08T22:55:48.456406+00:00",
@@ -28360,10 +28557,7 @@
   "v1|840213071254|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|840213075017|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|860215852020|0": "2026-12-09T03:05:45.810911+00:00",
-  "v1|860216491109|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|860216495487|0": "2026-12-09T01:01:24.222015+00:00",
-  "v1|860216512358|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|860216515294|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|860216539365|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|860216543229|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|860216554277|0": "2026-12-08T22:34:04.105341+00:00",
@@ -28906,9 +29100,10 @@
   "v1|860225546283|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|860225558157|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|860225559456|0": "2026-12-11T22:02:34.330462+00:00",
-  "v1|880190606158|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|880190620139|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|880190622684|0": "2026-12-08T22:13:11.191991+00:00",
+  "v1|860225585530|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|860225589730|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|860225595822|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|860225605012|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|880190683043|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|880190692985|0": "2026-12-08T22:55:48.456406+00:00",
   "v1|880190693048|0": "2026-12-08T22:55:48.456406+00:00",
@@ -29419,11 +29614,9 @@
   "v1|880198720578|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|880198725131|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|880198729664|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|880198741379|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|880198748206|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|900156175555|0": "2026-12-09T01:01:24.222015+00:00",
-  "v1|900156277081|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|900156279522|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|900156288930|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|900156308404|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|900156315292|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|900156315968|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|900156319867|0": "2026-12-08T22:34:04.105341+00:00",
@@ -30015,9 +30208,10 @@
   "v1|900163930797|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|900163933809|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|900163937346|0": "2026-12-11T22:02:34.330462+00:00",
-  "v1|920233473596|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|920233523774|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|920233528086|0": "2026-12-08T22:13:11.191991+00:00",
+  "v1|900163973181|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|900163978244|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|900163986265|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|900163987158|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|920233535425|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|920233535957|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|920233538347|0": "2026-12-08T22:34:04.105341+00:00",
@@ -30501,6 +30695,9 @@
   "v1|920245119068|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|920245125424|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|920245147177|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|920245165851|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|920245194198|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|920245198391|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|940154922653|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|940154951878|0": "2026-12-08T22:35:03.672245+00:00",
   "v1|940154957140|0": "2026-12-08T22:55:48.456406+00:00",
@@ -30709,12 +30906,14 @@
   "v1|940162162649|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|940162163661|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|940162168218|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|940162192086|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|940162209883|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|940162212036|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|940162218529|0": "2026-12-11T22:23:21.973596+00:00",
   "v1|960258014589|0": "2026-12-09T13:04:01.916799+00:00",
   "v1|960258061539|0": "2026-12-11T13:03:35.517231+00:00",
   "v1|960275268624|0": "2026-12-11T15:27:33.652868+00:00",
   "v1|960287151079|0": "2026-12-08T23:58:05.295942+00:00",
-  "v1|960288813356|0": "2026-12-08T22:13:11.191991+00:00",
-  "v1|960288827885|0": "2026-12-08T22:13:11.191991+00:00",
   "v1|960288837978|0": "2026-12-08T22:34:04.105341+00:00",
   "v1|960288906359|0": "2026-12-09T00:18:50.776480+00:00",
   "v1|960288906374|0": "2026-12-08T22:55:48.456406+00:00",
@@ -31321,7 +31520,13 @@
   "v1|960300645422|0": "2026-12-11T21:41:47.616972+00:00",
   "v1|960300647180|0": "2026-12-11T22:02:34.330462+00:00",
   "v1|960300651322|0": "2026-12-11T22:02:34.330462+00:00",
-  "v1|960300654707|0": "2026-12-11T22:02:34.330462+00:00"
+  "v1|960300654707|0": "2026-12-11T22:02:34.330462+00:00",
+  "v1|960300705299|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|960300706413|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|960300718150|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|960300719105|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|960300727531|0": "2026-12-11T22:23:21.973596+00:00",
+  "v1|960300730228|0": "2026-12-11T22:23:21.973596+00:00"
  },
  "usage": {
   "calls": 262,
